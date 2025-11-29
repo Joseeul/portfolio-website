@@ -39,7 +39,7 @@ export default function Hero() {
             className="text-5xl md:text-6xl font-bold text-color-primary leading-tight"
             variants={itemVariants}
           >
-            Hi There, I'm
+            Hi there, I'm
             <span className="text-color-blue"> Jose 👋</span>
           </motion.h1>
 

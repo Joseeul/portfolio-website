@@ -12,6 +12,15 @@ interface ExperienceItem {
 
 const experienceData: ExperienceItem[] = [
   {
+    company: "KEMENRISTEKDIKTI",
+    location: "Jakarta",
+    date: "May 2025 - Nov 2025",
+    title: "Junior Researcher",
+    description:
+      "I become a junior researcher at the Ministry of Research, Technology and Higher Education as an assistant.",
+    dotType: "solid",
+  },
+  {
     company: "Bina Nusantara University",
     location: "Jakarta",
     date: "Sep 2024 - Jul 2025",
