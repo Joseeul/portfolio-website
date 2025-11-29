@@ -70,7 +70,7 @@ const skillCategories = [
         name: "Express.js",
         iconSrc: "assets/icons/iconSkills/express_logo.svg",
       },
-      { name: "Node.js", iconSrc: "assets/icons/iconSkills/njs_logo.svg" },
+      { name: "Node.js", iconSrc: "assets/icons/iconSkills/node_js_logo.svg" },
       {
         name: "Tailwind CSS",
         iconSrc: "assets/icons/iconSkills/tailwind_logo.svg",
