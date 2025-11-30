@@ -3,6 +3,8 @@ import type { Certificate } from "@/types";
 import Sidebar from "../components/Sidebar";
 import CertificateCard from "../components/CertificateCard";
 
+export const dynamic = "force-dynamic";
+
 async function getCertificates() {
   const { data, error } = await supabase
     .from("certificates")

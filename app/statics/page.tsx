@@ -2,6 +2,8 @@ import Sidebar from "../components/Sidebar";
 import GitHubActivityCalendar from "../components/GithubActivityCalendar";
 import { supabase } from "@/lib/supabaseClient";
 
+export const dynamic = "force-dynamic";
+
 async function getProjectStatistics() {
   const { count: allCount, error: allError } = await supabase
     .from("projects")
@@ -57,11 +59,11 @@ export default async function Statics() {
         </div>
 
         <div className="flex flex-col lg:flex-row items-start mt-5 gap-5">
-          <img
+          {/* <img
             src="https://github-readme-stats.vercel.app/api/top-langs/?username=joseeul"
             alt="Top Languages"
             className="w-full lg:w-xs"
-          />
+          /> */}
           <div className="bg-white w-full lg:w-lg p-5 rounded-lg border-custom-color border-[0.5px] h-auto lg:h-76 overflow-y-auto">
             <h2 className="text-xl font-semibold text-gray-800 mb-6">
               All Time Projects Statics

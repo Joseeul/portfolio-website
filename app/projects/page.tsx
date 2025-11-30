@@ -3,6 +3,8 @@ import ProjectList from "./ProjectList";
 import { supabase } from "@/lib/supabaseClient";
 import { Project } from "@/types";
 
+export const dynamic = "force-dynamic";
+
 async function getProjects(): Promise<Project[]> {
   const { data, error } = await supabase.from("projects").select("*");
 
