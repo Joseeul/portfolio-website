@@ -12,8 +12,17 @@ interface ExperienceItem {
 
 const experienceData: ExperienceItem[] = [
   {
+    company: "ADIRA Finance",
+    location: "Jakarta Selatan",
+    date: "Feb 2026 - present",
+    title: "Software Engineer Intern",
+    description:
+        "At ADIRA Finance, I support Adiraku application maintenance and backend integrations, alongside developing comprehensive technical documentation and user guides.",
+    dotType: "solid",
+  },
+  {
     company: "ANKER Indonesia",
-    location: "Jakarta",
+    location: "Jakarta Utara",
     date: "Jun 2022 - Dec 2022",
     title: "Graphic Designer",
     description:

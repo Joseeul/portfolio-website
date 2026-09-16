@@ -14,7 +14,7 @@ const experienceData: ExperienceItem[] = [
   {
     company: "Bina Nusantara University",
     location: "Jakarta",
-    date: "Aug 2023 - present",
+    date: "2023 - present",
     title: "Mobile Application & Technology",
     description:
       "I am currently a fifth-semester student at Bina Nusantara University, majoring in Mobile Application & Technology. Beyond developing mobile apps, I also build websites and work across both frontend and backend development.",
@@ -23,7 +23,7 @@ const experienceData: ExperienceItem[] = [
   {
     company: "SMK Santa Maria",
     location: "Jakarta",
-    date: "Jul 2020 - Apr 2023",
+    date: "2020 - 2023",
     title: "Multimedia",
     description:
       "I create visual communication designs, including posters, animations, and short films. In addition, I’m also learning programming languages to expand my creative and technical capabilities.",
